@@ -3,7 +3,7 @@
 This repository contains a collection of German providers for CloudStream3.
 
 ### Installation
-In order to install this repository, paste [this link](https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json) into the field for the repository URL in CloudStream's *Add repository* menu.
+In order to install this repository, paste [this link](https://raw.githubusercontent.com/PCSerien/GermanProviders/refs/heads/main/repo.json) into the field for the repository URL in CloudStream's *Add repository* menu.
 
 ### Links
 [Official CloudStream repo](https://github.com/recloudstream/cloudstream) · [CloudStream Wiki](https://cloudstream.miraheze.org/wiki/Main_Page)
