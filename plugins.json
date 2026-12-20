@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://serienstream.to&sz=%size%",
+        "fileHash": "sha256-e09b0d2b17f4430d4ce828131d208b14660b942788770ed38cfb72e688d3c9f3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/PCSerien/GermanProviders",
+        "fileSize": 15532,
+        "status": 1,
+        "language": "de",
+        "authors": [
+            "Bnyro"
+        ],
+        "tvTypes": [
+            "Series"
+        ],
+        "version": 6,
+        "internalName": "Serienstream",
+        "description": "Enth\u00e4lt: Serienstream, Aniworld",
+        "url": "https://raw.githubusercontent.com/PCSerien/GermanProviders/builds/Serienstream.cs3",
+        "name": "Serienstream"
+    }
+]
