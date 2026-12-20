@@ -6,7 +6,7 @@ cloudstream {
     language = "de"
     // All of these properties are optional, you can safely remove them
 
-    description = "Enthält: Aniworld"
+    description = "Enthält: Serienstream, Aniworld"
     authors = listOf("Bnyro")
 
     /**
